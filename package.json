@@ -9,7 +9,7 @@
     "test:rules": "firebase.cmd emulators:exec --only database --project demo-sticker-wall --config firebase.test.json \"node tests/database.rules.test.mjs\""
   },
   "devDependencies": {
-    "@firebase/rules-unit-testing": "^5.0.2",
-    "firebase": "^12.18.0"
+    "@firebase/rules-unit-testing": "^6.0.0",
+    "firebase": "^13.5.1"
   }
 }
